@@ -20,6 +20,7 @@ URL: https://kde.org/
 License: GPL
 Group: Graphical desktop/KDE
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: cmake(Gettext)
 BuildRequires: cmake(PythonInterp)
 BuildRequires: cmake(KF5CoreAddons)
