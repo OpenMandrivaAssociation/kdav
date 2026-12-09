@@ -21,6 +21,7 @@ License: GPL
 Group: Graphical desktop/KDE
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 BuildRequires: cmake(Gettext)
 BuildRequires: cmake(PythonInterp)
 BuildRequires: cmake(KF5CoreAddons)
